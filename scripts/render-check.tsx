@@ -203,7 +203,7 @@ const checks: { label: string; html: string; contains?: string[]; excludes?: str
       "Availability calendar",
       "Free units per day",
       "eq-001",
-      "5 of 20 products held in this window",
+      "5 of 25 products held in this window",
       "Fully held",
       "Partly held",
     ],

@@ -3,7 +3,8 @@ import { CatalogClient } from "@/components/equipment/CatalogClient";
 
 export const metadata: Metadata = {
   title: "Catalogue — DWH",
-  description: "Browse Diverse Works Holdings' electrical, lighting, component, accessory and consumable catalogue.",
+  description:
+    "Browse the 2026 Electric Consumables range at Diverse Works Holdings — terminals, connectors, cable glands, heat-shrink, tools and cable.",
 };
 
 export default function EquipmentPage() {
@@ -15,8 +16,9 @@ export default function EquipmentPage() {
           Discover and specify your products.
         </h1>
         <p className="mt-3.5 text-base leading-relaxed text-text-dim">
-          Search and filter the electrical and lighting catalogue. Add items directly to your basket — it carries
-          through to the Project Builder.
+          Search the 2026 Electric Consumables range — terminals, lugs, cable glands, heat-shrink, braided
+          sleeving, sealed connectors, tools and cable. Add items directly to your basket — it carries through
+          to the Project Builder. Pricing is quoted per project.
         </p>
       </div>
       <CatalogClient />

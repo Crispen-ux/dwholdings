@@ -276,16 +276,16 @@ async function main() {
       dayOffset: 2,
       items: [
         { sku: "eq-001", qty: 8 },
-        { sku: "eq-005", qty: 4 },
-        { sku: "eq-009", qty: 40 },
-        { sku: "eq-013", qty: 12 },
+        { sku: "eq-010", qty: 4 },
+        { sku: "eq-012", qty: 40 },
+        { sku: "eq-022", qty: 12 },
       ],
     },
     "bk-1002": {
       dayOffset: 5,
       items: [
         { sku: "eq-001", qty: 6 },
-        { sku: "eq-003", qty: 10 },
+        { sku: "eq-004", qty: 10 },
       ],
     },
     "bk-1003": { dayOffset: 2, items: [{ sku: "eq-001", qty: 10 }] },

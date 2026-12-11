@@ -119,16 +119,16 @@ const MOCK_HOLDS: Record<string, { offset: number; items: { sku: string; qty: nu
     offset: 2,
     items: [
       { sku: "eq-001", qty: 8 },
-      { sku: "eq-005", qty: 4 },
-      { sku: "eq-009", qty: 40 },
-      { sku: "eq-013", qty: 12 },
+      { sku: "eq-010", qty: 4 },
+      { sku: "eq-012", qty: 40 },
+      { sku: "eq-022", qty: 12 },
     ],
   },
   "bk-1002": {
     offset: 5,
     items: [
       { sku: "eq-001", qty: 6 },
-      { sku: "eq-003", qty: 10 },
+      { sku: "eq-004", qty: 10 },
     ],
   },
   "bk-1003": { offset: 2, items: [{ sku: "eq-001", qty: 10 }] },
@@ -137,10 +137,10 @@ const MOCK_HOLDS: Record<string, { offset: number; items: { sku: string; qty: nu
 /** Units held per SKU per day offset — the picture the calendar draws in mock mode. */
 const MOCK_HELD: Record<string, Record<number, number>> = {
   "eq-001": { 2: 18, 5: 6 },
-  "eq-003": { 5: 10 },
-  "eq-005": { 2: 4 },
-  "eq-009": { 2: 40 },
-  "eq-013": { 2: 12 },
+  "eq-004": { 5: 10 },
+  "eq-010": { 2: 4 },
+  "eq-012": { 2: 40 },
+  "eq-022": { 2: 12 },
 };
 
 function mockAvailability(isInternal: boolean): PortalAvailability {

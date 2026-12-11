@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About — DWH",
-  description: "Why Diverse Works Holdings exists, and how it brings electrical and lighting supply together under one operating model.",
+  description:
+    "Why Diverse Works Holdings exists, and how it brings electrical supply, the 2026 Electric Consumables range and lighting together under one operating model.",
 };
 
 const principles = [
@@ -10,6 +11,13 @@ const principles = [
   { title: "Indicative, then reviewed", description: "Planning tools give fast, honest estimates. Final product selection and compliance sign-off always go through qualified review — we never claim automated certification." },
   { title: "Technology in service of supply", description: "Every tool we build — the Project Builder, stock visibility, delivery tracking — exists to make physical supply more reliable, not to replace the people who specify and deliver it." },
   { title: "Transparent by default", description: "Clients can see what's recommended, why, and what it costs — from first schedule through to delivery status." },
+];
+
+const whyUs = [
+  { title: "Quality first", description: "Products meet rigorous performance and durability standards, sourced from reputable suppliers that adhere to safety regulations." },
+  { title: "Broad selection", description: "A one-stop shop — everything your technician or workshop needs under one roof, from terminals and glands to tools and cable." },
+  { title: "Fast & reliable delivery", description: "Efficient logistics ensure your parts arrive when you need them, with delivery to site or collection." },
+  { title: "Customer focused", description: "Support from product selection through to after-sales — a knowledgeable team ready to assist." },
 ];
 
 export default function AboutPage() {
@@ -38,6 +46,31 @@ export default function AboutPage() {
             technology — planning tools, stock visibility, delivery tracking — to make specification, ordering and
             site delivery more transparent for everyone involved.
           </p>
+        </div>
+      </section>
+
+      <section className="border-b border-border py-16">
+        <div className="mx-auto max-w-[1200px] px-6">
+          <div className="mb-8 max-w-[800px]">
+            <div className="mb-2.5 text-xs font-semibold uppercase tracking-[2px] text-accent">What we supply</div>
+            <h2 className="font-display text-2xl font-bold">One roof for the whole schedule.</h2>
+            <p className="mt-4 text-base leading-relaxed text-text-dim">
+              We carry an extensive range — wiring, cable, conduit, switches, sockets, circuit breakers and
+              lighting — alongside the 2026 Electric Consumables range: terminals, cable glands, heat-shrink
+              tubing, braided sleeving and connectors like Deutsch, Delphi and Superseal, plus power and hand
+              tools, testers, meters and cable. Products are sourced from reputable suppliers to meet
+              high-quality standards and safety regulations, delivered fast and reliably, with a knowledgeable
+              team ready to help you find the right product for the job.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 gap-px border border-border bg-border md:grid-cols-4">
+            {whyUs.map((w) => (
+              <div key={w.title} className="bg-bg p-7">
+                <h3 className="text-[16px] font-semibold">{w.title}</h3>
+                <p className="mt-2.5 text-[13.5px] leading-relaxed text-text-dim">{w.description}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

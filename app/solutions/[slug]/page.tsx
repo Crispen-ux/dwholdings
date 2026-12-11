@@ -122,8 +122,8 @@ export default function SolutionDetailPage({ params }: { params: { slug: string 
                     </div>
                     <h3 className="mt-2 text-[14px] font-semibold leading-snug">{item.name}</h3>
                     <div className="mt-3 font-display text-base font-bold">
-                      R{item.dailyRate.toLocaleString()}
-                      <span className="text-xs font-normal text-text-faint"> / day</span>
+                      Price on request
+                      <span className="text-xs font-normal text-text-faint"> — quoted per project</span>
                     </div>
                   </div>
                 </div>

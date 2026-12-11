@@ -127,11 +127,11 @@ export const assetMetrics = {
 };
 
 export const sampleAssets: Asset[] = [
-  { id: "as-1", equipmentId: "eq-001", serial: "DB-0231", status: "deployed" },
-  { id: "as-2", equipmentId: "eq-003", serial: "ELU-0119", status: "deployed" },
-  { id: "as-3", equipmentId: "eq-009", serial: "DL-0442", status: "loaded" },
-  { id: "as-4", equipmentId: "eq-011", serial: "CD-0087", status: "inspection" },
-  { id: "as-5", equipmentId: "eq-013", serial: "SKT-0305", status: "maintenance" },
+  { id: "as-1", equipmentId: "eq-003", serial: "UT-0231", status: "deployed" },
+  { id: "as-2", equipmentId: "eq-020", serial: "CTK-0119", status: "deployed" },
+  { id: "as-3", equipmentId: "eq-011", serial: "DTK-0442", status: "loaded" },
+  { id: "as-4", equipmentId: "eq-019", serial: "PT-0087", status: "inspection" },
+  { id: "as-5", equipmentId: "eq-006", serial: "ETK-0305", status: "maintenance" },
 ];
 
 /** Mock records are tagged with the demo client they belong to. Admins see everything. */
