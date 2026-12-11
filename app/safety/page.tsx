@@ -16,7 +16,7 @@ export default function SafetyPage() {
         {
           heading: "1. Indicative recommendations, not certified designs",
           paragraphs: [
-            "The Project Builder and Catalogue produce indicative product recommendations based on the information provided. They are planning tools, not a substitute for professional engineering assessment.",
+            "The Catalogue produces indicative product recommendations based on the information provided. It is a planning tool, not a substitute for professional engineering assessment.",
             "Diverse Works Holdings does not automatically certify electrical safety, circuit design or installation compliance through these tools. Any warnings shown (for example around connected load or outdoor IP ratings) are general planning flags, not a safety sign-off.",
           ],
         },

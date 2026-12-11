@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 const principles = [
   { title: "One partner, not five suppliers", description: "Electrical systems, lighting, components, accessories and consumables are sourced and supplied as one coordinated schedule, not five separate orders." },
   { title: "Indicative, then reviewed", description: "Planning tools give fast, honest estimates. Final product selection and compliance sign-off always go through qualified review — we never claim automated certification." },
-  { title: "Technology in service of supply", description: "Every tool we build — the Project Builder, stock visibility, delivery tracking — exists to make physical supply more reliable, not to replace the people who specify and deliver it." },
+  { title: "Technology in service of supply", description: "Every tool we build — the Catalogue, stock visibility, delivery tracking — exists to make physical supply more reliable, not to replace the people who specify and deliver it." },
   { title: "Transparent by default", description: "Clients can see what's recommended, why, and what it costs — from first schedule through to delivery status." },
 ];
 

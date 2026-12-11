@@ -10,7 +10,6 @@ import { Logo } from "@/components/brand/Logo";
 
 const links = [
   { href: "/solutions", label: "Solutions" },
-  { href: "/event-builder", label: "Project Builder" },
   { href: "/equipment", label: "Catalogue" },
   { href: "/projects", label: "Projects" },
   { href: "/about", label: "About" },
@@ -62,7 +61,7 @@ export function Nav() {
             <Link href="/portal">Portal</Link>
           </Button>
           <Button asChild className="hidden md:inline-flex">
-            <Link href="/event-builder">Plan Your Project</Link>
+            <Link href="/request-quote">Plan Your Project</Link>
           </Button>
 
           <button
@@ -121,7 +120,7 @@ export function Nav() {
                   </Link>
                 </Button>
                 <Button asChild size="lg">
-                  <Link href="/event-builder" onClick={() => setOpen(false)}>
+                  <Link href="/request-quote" onClick={() => setOpen(false)}>
                     Plan Your Project
                   </Link>
                 </Button>

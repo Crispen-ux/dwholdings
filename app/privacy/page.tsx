@@ -11,12 +11,12 @@ export default function PrivacyPage() {
     <LegalLayout
       title="Privacy Policy"
       updated="12 November 2026"
-      intro="This Privacy Policy explains how Diverse Works Holdings collects, uses and protects information when you use this website, the Project Builder, the Catalogue, or the Portal, and when you engage us for electrical and lighting supply."
+      intro="This Privacy Policy explains how Diverse Works Holdings collects, uses and protects information when you use this website, the Catalogue, or the Portal, and when you engage us for electrical and lighting supply."
       sections={[
         {
           heading: "1. Information we collect",
           paragraphs: [
-            "We collect information you provide directly, such as your name, company, email address, phone number, project details and product selections submitted through the Project Builder, Catalogue, Contact form or Request a Quote form.",
+            "We collect information you provide directly, such as your name, company, email address, phone number, project details and product selections submitted through the Catalogue, Contact form or Request a Quote form.",
             "We also collect limited technical information automatically, such as browser type and general usage patterns, to help us maintain and improve the site.",
           ],
         },
@@ -24,7 +24,7 @@ export default function PrivacyPage() {
           heading: "2. How we use information",
           paragraphs: [
             "Information is used to respond to enquiries, prepare supply quotes, coordinate orders and deliveries, and to communicate with you about your project.",
-            "We may use aggregated, non-identifying usage information to improve the Project Builder's recommendations and this website generally.",
+            "We may use aggregated, non-identifying usage information to improve our recommendations and this website generally.",
           ],
         },
         {
@@ -49,7 +49,7 @@ export default function PrivacyPage() {
         {
           heading: "6. Cookies",
           paragraphs: [
-            "This prototype does not set tracking or advertising cookies. A production deployment may use functional cookies (for example, to remember your Project Builder configuration, portal session or product basket) — this policy will be updated accordingly.",
+            "This prototype does not set tracking or advertising cookies. A production deployment may use functional cookies (for example, to remember your portal session or product basket) — this policy will be updated accordingly.",
           ],
         },
         {

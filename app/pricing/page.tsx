@@ -55,16 +55,16 @@ export default function PricingPage() {
             <div>
               <h2 className="font-display text-2xl font-bold">Get your own indicative estimate today</h2>
               <p className="mt-2 max-w-[480px] text-[14px] text-text-dim">
-                The Project Builder gives you a rules-based indicative schedule in seconds — no prices published,
+                Request a quote for a rules-based indicative schedule — no prices published,
                 just a clear view of what you need.
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
               <Button asChild size="lg">
-                <Link href="/event-builder">Open Project Builder</Link>
+                <Link href="/request-quote">Request a Quote</Link>
               </Button>
               <Button asChild variant="outline" size="lg">
-                <Link href="/request-quote">Request a Quote</Link>
+                <Link href="/contact">Talk to a Specialist</Link>
               </Button>
             </div>
           </div>

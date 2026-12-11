@@ -77,11 +77,10 @@ export function RequestQuoteForm() {
           will review your requirements and follow up with an indicative supply quote.
         </p>
         <p className="mt-3 text-[12px] leading-relaxed text-text-faint">
-          Want a live schedule instead of waiting? Use the Project Builder for an instant indicative
-          estimate.
+          Need it sooner or have a custom requirement? Talk to a technical specialist directly.
         </p>
         <Button asChild className="mt-4">
-          <Link href="/event-builder">Open Project Builder</Link>
+          <Link href="/contact">Talk to a Specialist</Link>
         </Button>
       </div>
     );

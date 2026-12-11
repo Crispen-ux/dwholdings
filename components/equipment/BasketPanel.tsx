@@ -54,12 +54,12 @@ export function BasketPanel() {
             </div>
           ))}
 
-          <Link href="/event-builder" className="btn btn-primary mt-2 w-full py-3 text-[13px]">
-            Continue in Project Builder
+          <Link href="/request-quote" className="btn btn-primary mt-2 w-full py-3 text-[13px]">
+            Request a Quote for These Items
           </Link>
           <div className="text-[11px] leading-relaxed text-text-faint">
             Pricing is provided with your tailored quote. Delivery, handling and installation support are
-            calculated in the Project Builder.
+            quoted on request.
           </div>
         </div>
       )}

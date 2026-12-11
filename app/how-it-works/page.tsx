@@ -7,9 +7,9 @@ export const metadata: Metadata = {
 };
 
 const steps = [
-  { n: "01", title: "Tell us about your project", description: "Sector, project scale, site and environment — the starting inputs for every schedule." },
-  { n: "02", title: "Configure your supply", description: "Power distribution, containment, enclosures, lighting, components and logistics are configured step by step in the Project Builder." },
-  { n: "03", title: "Receive a recommendation", description: "An indicative product schedule, crew requirement, delivery window and estimate are generated in real time." },
+  { n: "01", title: "Tell us about your project", description: "Sector, project scale, site and environment — the starting inputs for every quote." },
+  { n: "02", title: "Scope your supply", description: "Power distribution, containment, enclosures, lighting, components and logistics are scoped with your DWH specialist." },
+  { n: "03", title: "Receive your schedule", description: "An indicative product schedule, delivery window and estimate are prepared and returned with your quote." },
   { n: "04", title: "Approve your quote", description: "Review the full schedule, adjust as needed, and approve a formal supply quote." },
   { n: "05", title: "We prepare and deliver", description: "Products are picked, checked and scheduled, then delivered to site or prepared for collection." },
   { n: "06", title: "We support hand-over", description: "Our team stays available for substitutions, additions and snag-list consumables after delivery." },
@@ -47,7 +47,7 @@ export default function HowItWorksPage() {
           </div>
 
           <div className="mt-12 flex flex-wrap gap-3.5">
-            <Link href="/event-builder" className="btn btn-primary px-6 py-3.5 text-sm">
+            <Link href="/request-quote" className="btn btn-primary px-6 py-3.5 text-sm">
               Plan Your Project
             </Link>
             <Link href="/contact" className="btn btn-ghost border border-border px-6 py-3.5 text-sm">

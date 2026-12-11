@@ -14,8 +14,8 @@ export default function ContactPage() {
         Talk to a technical specialist.
       </h1>
       <p className="mt-4 max-w-[540px] text-base leading-relaxed text-text-dim">
-        For anything the Project Builder can&apos;t answer directly — custom requirements, multi-site rollouts,
-        or general enquiries — send us a message and a specialist will follow up.
+        For custom requirements, multi-site rollouts, or general enquiries — send us a message and a
+        specialist will follow up.
       </p>
       <div className="mt-10">
         <ContactForm />

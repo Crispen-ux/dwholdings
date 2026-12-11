@@ -106,10 +106,10 @@ export default function ProjectsPage() {
             <div>
               <h2 className="font-display text-2xl font-bold">Planning something similar?</h2>
               <p className="mt-2 max-w-[480px] text-[14px] text-text-dim">
-                Build your component schedule and get an indicative supply estimate in minutes.
+                Tell us what you need and get an indicative supply estimate from a specialist.
               </p>
             </div>
-            <Link href="/event-builder" className="btn btn-primary px-6 py-3.5 text-sm">
+            <Link href="/request-quote" className="btn btn-primary px-6 py-3.5 text-sm">
               Plan Your Project
             </Link>
           </div>

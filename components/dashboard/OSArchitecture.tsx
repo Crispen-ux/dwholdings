@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 const nodes = [
-  "CRM", "Quotes", "Project Builder", "Inventory", "Asset Tracking",
+  "CRM", "Quotes", "Inventory", "Asset Tracking",
   "Crew", "Logistics", "Pricing", "Maintenance", "Billing", "Analytics", "AI",
 ];
 

@@ -55,11 +55,11 @@ export default function SolutionDetailPage({ params }: { params: { slug: string 
           </h1>
           <p className="mt-5 max-w-[560px] text-base leading-relaxed text-text-dim">{solution.summary}</p>
           <div className="mt-9 flex flex-wrap gap-3.5">
-            <Link href="/event-builder" className="btn btn-primary px-6 py-3.5 text-sm">
-              Plan Your Project
-            </Link>
-            <Link href="/request-quote" className="btn btn-ghost border border-border px-6 py-3.5 text-sm">
+            <Link href="/request-quote" className="btn btn-primary px-6 py-3.5 text-sm">
               Request a Technical Quote
+            </Link>
+            <Link href="/contact" className="btn btn-ghost border border-border px-6 py-3.5 text-sm">
+              Talk to a Specialist
             </Link>
           </div>
         </div>
@@ -174,13 +174,13 @@ export default function SolutionDetailPage({ params }: { params: { slug: string 
             <div>
               <h2 className="font-display text-2xl font-bold">Ready to configure your {solution.name.toLowerCase()}?</h2>
               <p className="mt-2 max-w-[480px] text-[14px] text-text-dim">
-                Build a full component schedule in the Project Builder, or talk to a technical specialist about
+                Request a quote for a full component schedule, or talk to a technical specialist about
                 your requirements.
               </p>
             </div>
             <div className="flex shrink-0 flex-wrap gap-3">
-              <Link href="/event-builder" className="btn btn-primary px-6 py-3.5 text-sm">
-                Plan Your Project
+              <Link href="/request-quote" className="btn btn-primary px-6 py-3.5 text-sm">
+                Request a Quote
               </Link>
               <Link href="/contact" className="btn btn-ghost border border-border px-6 py-3.5 text-sm">
                 Talk to a Specialist

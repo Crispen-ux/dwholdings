@@ -3,7 +3,7 @@ import { Logo } from "@/components/brand/Logo";
 
 const columns = [
   { title: "Company", links: [["Solutions", "/solutions"], ["Projects", "/projects"], ["About", "/about"], ["Contact", "/contact"]] },
-  { title: "Platform", links: [["Project Builder", "/event-builder"], ["Catalogue", "/equipment"], ["Portal", "/portal"], ["Quoting", "/pricing"]] },
+  { title: "Platform", links: [["Catalogue", "/equipment"], ["Portal", "/portal"], ["Quoting", "/pricing"]] },
   { title: "Legal", links: [["Privacy", "/privacy"], ["Terms", "/terms"], ["Supply Terms", "/rental-terms"], ["Safety", "/safety"]] },
 ];
 

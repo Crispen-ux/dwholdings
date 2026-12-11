@@ -14,8 +14,7 @@ export default function RequestQuotePage() {
         Get an indicative supply quote.
       </h1>
       <p className="mt-4 max-w-[540px] text-base leading-relaxed text-text-dim">
-        Share the basics and a DWH technical specialist will follow up — or build your schedule live in
-        the Project Builder for an instant estimate.
+        Share the basics and a DWH technical specialist will follow up with an indicative supply quote.
       </p>
       <div className="mt-10">
         <RequestQuoteForm />

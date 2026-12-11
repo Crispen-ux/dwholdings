@@ -31,7 +31,7 @@ export function HeroAnimatedContent() {
       </motion.p>
       <motion.div variants={item} className="mt-9 flex flex-wrap gap-3.5">
         <Button asChild size="lg">
-          <Link href="/event-builder">Plan Your Project</Link>
+          <Link href="/request-quote">Plan Your Project</Link>
         </Button>
         <Button asChild variant="outline" size="lg">
           <Link href="/solutions">Explore Solutions</Link>
