@@ -23,6 +23,9 @@ export function Footer() {
               <a href="tel:+27693296064" className="hover:text-text">
                 069 329 6064
               </a>
+              <a href="mailto:info@dwholdings.co.za" className="hover:text-text">
+                info@dwholdings.co.za
+              </a>
               <a
                 href="https://www.electricconsumables.co.za"
                 target="_blank"
