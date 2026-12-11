@@ -28,6 +28,7 @@ export const categories: EquipmentCategory[] = [
 export const equipment: Equipment[] = [
   {
     id: "eq-001",
+    image: "/products/eq-001.jpg",
     name: "Industrial Plugs and Sockets",
     category: "electrical",
     description:
@@ -40,6 +41,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-002",
+    image: "/products/eq-002.jpg",
     name: "Fuse Kits — Mini / Auto / Maxi Blade + Puller",
     category: "electrical",
     description:
@@ -52,6 +54,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-003",
+    image: "/products/eq-003.jpg",
     name: "UNI-T Test Instruments",
     category: "electrical",
     description:
@@ -64,6 +67,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-004",
+    image: "/products/eq-004.jpg",
     name: "Terminals and Splice",
     category: "components",
     description:
@@ -76,6 +80,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-005",
+    image: "/products/eq-005.jpg",
     name: "Cable Lugs and Ferrules",
     category: "components",
     description:
@@ -88,6 +93,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-006",
+    image: "/products/eq-006.jpg",
     name: "Electrical Terminals Kits",
     category: "components",
     description:
@@ -100,6 +106,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-007",
+    image: "/products/eq-007.jpg",
     name: "Conduit Sleeves",
     category: "components",
     description:
@@ -112,6 +119,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-008",
+    image: "/products/eq-008.jpg",
     name: "Delphi Connectors",
     category: "components",
     description:
@@ -124,6 +132,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-009",
+    image: "/products/eq-009.jpg",
     name: "AMP Superseal 1.5 Series",
     category: "components",
     description:
@@ -136,6 +145,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-010",
+    image: "/products/eq-010.jpg",
     name: "Deutsch Connector Series",
     category: "components",
     description:
@@ -148,6 +158,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-011",
+    image: "/products/eq-011.jpg",
     name: "Deutsch DT Series Connector Kit",
     category: "components",
     description:
@@ -160,6 +171,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-012",
+    image: "/products/eq-012.jpg",
     name: "Cable Ties (Nylon 6.6)",
     category: "accessories",
     description:
@@ -172,6 +184,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-013",
+    image: "/products/eq-013.jpg",
     name: "Stainless Steel Cable Ties",
     category: "accessories",
     description:
@@ -184,6 +197,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-014",
+    image: "/products/eq-014.jpg",
     name: "Electrical Tape",
     category: "accessories",
     description:
@@ -196,6 +210,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-015",
+    image: "/products/eq-015.jpg",
     name: "Braided Sleeving",
     category: "accessories",
     description:
@@ -208,6 +223,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-016",
+    image: "/products/eq-016.jpg",
     name: "Heatshrink Tubing",
     category: "accessories",
     description:
@@ -220,6 +236,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-017",
+    image: "/products/eq-017.jpg",
     name: "Heat Shrink Tubing Kits",
     category: "accessories",
     description:
@@ -232,6 +249,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-018",
+    image: "/products/eq-018.jpg",
     name: "Hand Tools",
     category: "accessories",
     description:
@@ -244,6 +262,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-019",
+    image: "/products/eq-019.jpg",
     name: "Power Tools",
     category: "accessories",
     description:
@@ -256,6 +275,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-020",
+    image: "/products/eq-020.jpg",
     name: "Deutsch Crimping Tool Kit",
     category: "accessories",
     description:
@@ -268,6 +288,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-021",
+    image: "/products/eq-021.jpg",
     name: "Field Crimping Tool Kit",
     category: "accessories",
     description:
@@ -280,6 +301,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-022",
+    image: "/products/eq-022.jpg",
     name: "Cable Glands",
     category: "supplies",
     description:
@@ -292,6 +314,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-023",
+    image: "/products/eq-023.jpg",
     name: "Automotive Wire",
     category: "supplies",
     description:
@@ -304,6 +327,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-024",
+    image: "/products/eq-024.jpg",
     name: "Battery Cable",
     category: "supplies",
     description:
@@ -316,6 +340,7 @@ export const equipment: Equipment[] = [
   },
   {
     id: "eq-025",
+    image: "/products/eq-025.jpg",
     name: "Mining Cables",
     category: "supplies",
     description:

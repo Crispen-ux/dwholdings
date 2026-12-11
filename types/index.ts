@@ -35,6 +35,8 @@ export type EquipmentCategory =
 export interface Equipment {
   id: string;
   name: string;
+  /** Path to the product photo in /public/products, when one exists. */
+  image?: string;
   category: EquipmentCategory;
   description: string;
   specs: Record<string, string>;

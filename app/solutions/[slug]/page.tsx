@@ -109,7 +109,7 @@ export default function SolutionDetailPage({ params }: { params: { slug: string 
                 <div key={item.id} className="overflow-hidden rounded border border-border bg-surface">
                   <div className="relative h-24 w-full border-b border-border bg-surface2">
                     <Image
-                      src={photoUrl(item.id, 320, 200)}
+                      src={item.image ?? photoUrl(item.id, 320, 200)}
                       alt={item.name}
                       fill
                       sizes="240px"

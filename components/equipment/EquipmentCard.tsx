@@ -26,7 +26,7 @@ export function EquipmentCard({ item }: { item: Equipment }) {
     <Card className="flex flex-col overflow-hidden transition-transform duration-200 hover:-translate-y-1 hover:border-text-faint">
       <div className="relative h-32 w-full border-b border-border bg-surface2">
         <Image
-          src={photoUrl(item.id, 480, 320)}
+          src={item.image ?? photoUrl(item.id, 480, 320)}
           alt={item.name}
           fill
           sizes="(max-width: 640px) 100vw, 360px"
