@@ -164,6 +164,8 @@ export interface StageEvent {
   region: string;
   infrastructure: string[];
   outcome: string;
+  /** Path to the project photo in /public/projects, when one exists. */
+  image?: string;
 }
 
 /** Whoever is signed into the portal — a DWH admin or one client account. */

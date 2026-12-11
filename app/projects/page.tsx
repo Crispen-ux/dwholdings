@@ -41,7 +41,7 @@ export default function ProjectsPage() {
               <RevealOnScroll key={p.id} delay={idx * 0.05} className="flex flex-col rounded border border-border bg-surface overflow-hidden">
                 <div className="relative flex h-44 items-end border-b border-border bg-surface2 p-5">
                   <Image
-                    src={photoUrl(p.id, 800, 440)}
+                    src={p.image ?? photoUrl(p.id, 800, 440)}
                     alt={p.name}
                     fill
                     sizes="(max-width: 768px) 100vw, 600px"
@@ -75,6 +75,27 @@ export default function ProjectsPage() {
                 </div>
               </RevealOnScroll>
             ))}
+          </div>
+
+          <div className="mt-7 border-t border-border pt-5 text-[11px] leading-relaxed text-text-dim">
+            <span className="font-semibold uppercase tracking-wide">Photo credits: </span>
+            office — “New office” by{" "}
+            <a href="https://commons.wikimedia.org/wiki/File:New_office.jpg" target="_blank" rel="noopener noreferrer" className="underline hover:text-text">
+              Phil Whitehouse
+            </a>{" "}
+            (CC BY 2.0) · warehouse — “Modern warehouse with pallet rack storage system” by{" "}
+            <a href="https://commons.wikimedia.org/wiki/File:Modern_warehouse_with_pallet_rack_storage_system.jpg" target="_blank" rel="noopener noreferrer" className="underline hover:text-text">
+              Axisadman
+            </a>{" "}
+            (CC BY-SA 3.0) · retail — “Vegetable oils aisle, Meny Supermarket Bergen” by{" "}
+            <a href="https://commons.wikimedia.org/wiki/File:Vegetable_oils_etc._aisle_in_Meny_Supermarket_in_Bergen_Storsenter_Shopping_Mall,_Bergen,_Norway_2017-10-23_a.jpg" target="_blank" rel="noopener noreferrer" className="underline hover:text-text">
+              Wolfmann
+            </a>{" "}
+            (CC BY-SA 4.0) · lighting — “Lille floodlight” by{" "}
+            <a href="https://commons.wikimedia.org/wiki/File:2007_10_05_06_38Lille.jpg" target="_blank" rel="noopener noreferrer" className="underline hover:text-text">
+              Lamiot
+            </a>{" "}
+            (CC BY 3.0) — via Wikimedia Commons.
           </div>
         </div>
       </section>
