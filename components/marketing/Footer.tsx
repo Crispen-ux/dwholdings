@@ -15,7 +15,7 @@ export function Footer() {
           <div>
             <Logo />
             <p className="mt-3 max-w-[240px] text-[13px] text-text-dim">
-              Electrical, lighting, components & consumables
+              Supply and Distribution of Electrical Components, Accessories, Consumables, Safety and PPE
               <br />
               South Africa
             </p>
