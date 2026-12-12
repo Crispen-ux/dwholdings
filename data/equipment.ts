@@ -20,7 +20,8 @@ export const categories: EquipmentCategory[] = [
  * DWH catalogue — the range set out in the Electric Consumables
  * "2026 Product Overview": terminals, lugs, cable glands, heat-shrink,
  * braided sleeving, sealed connectors (Deutsch, Delphi, Superseal),
- * power and hand tools, test instruments and cable.
+ * power and hand tools, test instruments and cable — plus site PPE
+ * (eq-026), supplied by DWH and quoted per project.
  *
  * The 2026 range carries no lighting SKUs — lighting remains a DWH
  * service quoted per project.
@@ -350,5 +351,18 @@ export const equipment: Equipment[] = [
     available: true,
     quantityAvailable: 90,
     compatiblePackages: ["standard-power", "premium-power"],
+  },
+  {
+    id: "eq-026",
+    image: "/products/eq-026.jpg",
+    name: "Personal Protective Equipment (PPE)",
+    category: "accessories",
+    description:
+      "Site safety wear for electrical and installation work — hard hats, hi-vis vests, work gloves, safety boots and eye and ear protection. Quoted per project and not supplied with equipment unless ordered.",
+    specs: { Head: "Hard hats", Visibility: "Hi-vis vests", Hands: "Work gloves", "Eyes & ears": "Goggles & plugs" },
+    dailyRate: 95,
+    available: true,
+    quantityAvailable: 250,
+    compatiblePackages: [],
   },
 ];
