@@ -10,6 +10,7 @@ const capabilities = [
   "Containment & Components",
   "Installation Accessories",
   "Cable & Consumables",
+  "Site PPE",
 ];
 
 export function TrustStrip() {
