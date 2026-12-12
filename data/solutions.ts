@@ -130,20 +130,18 @@ export const solutions: Solution[] = [
     summary:
       "Cable ties, insulation tape, tool kits and installation accessories for electrical teams.",
     tagline: "The practical accessories that keep an installation moving.",
-    equipmentCategories: ["accessories", "ppe"],
+    equipmentCategories: ["accessories"],
     useCases: [
       "Cable bundling and management on commercial and industrial sites",
       "Phase identification and termination with insulation tape",
       "Insulated hand-tool kits for electrical teams and maintenance crews",
       "Site replenishment and snag-list accessories",
-      "Outfitting site teams with hard hats, hi-vis, gloves and eye/ear protection",
     ],
     capabilities: [
       "UV-stabilised nylon and stainless steel cable ties in contractor pack sizes",
       "PVC insulation tape, braided sleeving and heatshrink tubing for protection and identification",
       "Heat shrink tubing kits in black or colour for circuit identification",
       "Hand tools, power tools and Deutsch crimping tool kits for installation teams",
-      "Site PPE — hard hats, hi-vis vests, work gloves, safety boots and eye and ear protection",
       "Fast-moving accessory packs for site teams",
       "Delivery or collection for scheduled site requirements",
     ],
@@ -193,6 +191,40 @@ export const solutions: Solution[] = [
       "Cable sizing and voltage drop must be confirmed by the installing contractor or engineer.",
       "Gland size must match the cable diameter and the enclosure entry — check before ordering.",
       "Drum and pack quantities are supplied as standard; custom lengths may affect lead time.",
+    ],
+  },
+  {
+    slug: "ppe",
+    num: "06",
+    name: "PPE",
+    summary:
+      "Hard hats, hi-vis vests, work gloves, safety boots and eye and ear protection supplied for site teams, maintenance crews and contractors.",
+    tagline: "The safety layer that lets every crew start the shift.",
+    equipmentCategories: ["ppe"],
+    useCases: [
+      "Outfitting electrical teams with hard hats, hi-vis and gloves for live site work",
+      "Eye and ear protection for cutting, drilling and installation tasks",
+      "Safety boots and hand protection for maintenance and hand-over crews",
+      "Bulk PPE replenishment for contractors and multi-site programmes",
+    ],
+    capabilities: [
+      "Hard hats, hi-vis vests, work gloves and safety boots",
+      "Safety goggles, face protection and ear plugs or defenders",
+      "Quantities matched to crew size and programme duration",
+      "Quoted per project alongside your equipment schedule",
+      "Delivery to site or collection from our Johannesburg warehouse",
+    ],
+    process: [
+      { title: "Crew review", description: "We confirm crew sizes, site conditions and the protection the work requires." },
+      { title: "PPE selection", description: "Head, hand, foot, eye and ear protection is matched to the tasks and environment." },
+      { title: "Stock confirmation", description: "Quantities are checked against stock and reserved for the delivery window." },
+      { title: "Delivery or collection", description: "Orders are picked, checked and dispatched, or prepared for collection." },
+      { title: "Replenishment", description: "Repeat and standing orders keep site stock topped up through the programme." },
+    ],
+    considerations: [
+      "PPE must be inspected and maintained by the wearer before every use.",
+      "PPE is not supplied with equipment unless it is ordered as part of the schedule.",
+      "Site colour coding and specific standards should be confirmed at specification stage.",
     ],
   },
 ];

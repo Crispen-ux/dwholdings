@@ -39,7 +39,7 @@ export function SolutionsGrid() {
         <div className="mb-11 max-w-[600px]">
           <div className="mb-3.5 text-xs font-semibold uppercase tracking-[2px] text-accent">Solutions</div>
           <h2 className="font-display text-[clamp(28px,4vw,42px)] font-bold leading-[1.1] tracking-tight">
-            Five supply categories. One accountable partner.
+            Six supply categories. One accountable partner.
           </h2>
         </div>
         <RevealOnScroll className="grid grid-cols-1 gap-px border border-border bg-border md:grid-cols-3">

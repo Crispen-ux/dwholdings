@@ -5,7 +5,7 @@ import { RevealOnScroll } from "@/components/marketing/RevealOnScroll";
 
 export const metadata: Metadata = {
   title: "Solutions — DWH",
-  description: "Five supply categories — electrical systems, lighting, components, accessories and consumables.",
+  description: "Six supply categories — electrical systems, lighting, components, accessories, consumables and PPE.",
 };
 
 export default function SolutionsIndexPage() {
@@ -15,11 +15,11 @@ export default function SolutionsIndexPage() {
         <div className="mx-auto max-w-[1200px] px-6">
           <div className="mb-3.5 text-xs font-semibold uppercase tracking-[2px] text-accent">Solutions</div>
           <h1 className="max-w-[720px] font-display text-[clamp(32px,5vw,56px)] font-bold leading-[1.05] tracking-tight">
-            Five supply categories. One accountable partner.
+            Six supply categories. One accountable partner.
           </h1>
           <p className="mt-5 max-w-[560px] text-base leading-relaxed text-text-dim">
             Procurement is often fragmented across suppliers. Diverse Works Holdings brings electrical systems,
-            lighting, components, accessories and consumables together under one supply model.
+            lighting, components, accessories, consumables and PPE together under one supply model.
           </p>
         </div>
       </header>
