@@ -6,6 +6,7 @@ export const categoryLabels: Record<EquipmentCategory, string> = {
   components: "Components",
   accessories: "Accessories",
   supplies: "Supplies & Consumables",
+  ppe: "PPE",
 };
 
 export const categories: EquipmentCategory[] = [
@@ -14,6 +15,7 @@ export const categories: EquipmentCategory[] = [
   "components",
   "accessories",
   "supplies",
+  "ppe",
 ];
 
 /**
@@ -356,7 +358,7 @@ export const equipment: Equipment[] = [
     id: "eq-026",
     image: "/products/eq-026.jpg",
     name: "Personal Protective Equipment (PPE)",
-    category: "accessories",
+    category: "ppe",
     description:
       "Site safety wear for electrical and installation work — hard hats, hi-vis vests, work gloves, safety boots and eye and ear protection. Quoted per project and not supplied with equipment unless ordered.",
     specs: { Head: "Hard hats", Visibility: "Hi-vis vests", Hands: "Work gloves", "Eyes & ears": "Goggles & plugs" },

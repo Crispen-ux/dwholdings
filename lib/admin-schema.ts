@@ -166,6 +166,7 @@ export const EQUIPMENT_CATEGORIES = [
   { value: "components", label: "Components" },
   { value: "accessories", label: "Accessories" },
   { value: "supplies", label: "Supplies & Consumables" },
+  { value: "ppe", label: "PPE" },
 ];
 
 const ACCOUNT_REF: AdminField = {

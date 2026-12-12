@@ -130,18 +130,20 @@ export const solutions: Solution[] = [
     summary:
       "Cable ties, insulation tape, tool kits and installation accessories for electrical teams.",
     tagline: "The practical accessories that keep an installation moving.",
-    equipmentCategories: ["accessories"],
+    equipmentCategories: ["accessories", "ppe"],
     useCases: [
       "Cable bundling and management on commercial and industrial sites",
       "Phase identification and termination with insulation tape",
       "Insulated hand-tool kits for electrical teams and maintenance crews",
       "Site replenishment and snag-list accessories",
+      "Outfitting site teams with hard hats, hi-vis, gloves and eye/ear protection",
     ],
     capabilities: [
       "UV-stabilised nylon and stainless steel cable ties in contractor pack sizes",
       "PVC insulation tape, braided sleeving and heatshrink tubing for protection and identification",
       "Heat shrink tubing kits in black or colour for circuit identification",
       "Hand tools, power tools and Deutsch crimping tool kits for installation teams",
+      "Site PPE — hard hats, hi-vis vests, work gloves, safety boots and eye and ear protection",
       "Fast-moving accessory packs for site teams",
       "Delivery or collection for scheduled site requirements",
     ],

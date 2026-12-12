@@ -30,7 +30,8 @@ export type EquipmentCategory =
   | "lighting"
   | "components"
   | "accessories"
-  | "supplies";
+  | "supplies"
+  | "ppe";
 
 export interface Equipment {
   id: string;

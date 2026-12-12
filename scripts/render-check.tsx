@@ -206,6 +206,7 @@ const checks: { label: string; html: string; contains?: string[]; excludes?: str
       "5 of 26 products held in this window",
       "Fully held",
       "Partly held",
+      "PPE",
     ],
     excludes: [],
   },
