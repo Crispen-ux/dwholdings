@@ -20,19 +20,11 @@ export function Footer() {
               South Africa
             </p>
             <div className="mt-3.5 flex flex-col gap-1.5 text-[13px] text-text-dim">
-              <a href="tel:+27693296064" className="hover:text-text">
-                069 329 6064
+              <a href="tel:+27636708744" className="hover:text-text">
+                +27 63 670 8744
               </a>
               <a href="mailto:info@dwholdings.co.za" className="hover:text-text">
                 info@dwholdings.co.za
-              </a>
-              <a
-                href="https://www.electricconsumables.co.za"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-text"
-              >
-                electricconsumables.co.za
               </a>
             </div>
           </div>

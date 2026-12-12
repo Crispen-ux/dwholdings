@@ -18,7 +18,7 @@ export default function EquipmentPage() {
         <p className="mt-3.5 text-base leading-relaxed text-text-dim">
           Search the 2026 Electric Consumables range — terminals, lugs, cable glands, heat-shrink, braided
           sleeving, sealed connectors, tools and cable. Add items directly to your basket to build your
-          selection. Pricing is quoted per project.
+          selection. Pricing is quoted per project. PPE not included.
         </p>
       </div>
       <CatalogClient />

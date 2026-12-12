@@ -59,7 +59,7 @@ export function BasketPanel() {
           </Link>
           <div className="text-[11px] leading-relaxed text-text-faint">
             Pricing is provided with your tailored quote. Delivery, handling and installation support are
-            quoted on request.
+            quoted on request. PPE not included.
           </div>
         </div>
       )}
